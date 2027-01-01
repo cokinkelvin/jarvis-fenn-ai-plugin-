@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis for Fenn",
+  "description": "Production-ready Fenn (fenn.click) plugin workbench, live JSON protocol simulator, and downloadable Python bundle for the Jarvis AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
