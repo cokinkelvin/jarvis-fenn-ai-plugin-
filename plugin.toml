@@ -1,0 +1,5 @@
+id = "jarvis-ai"
+name = "Jarvis"
+icon = "sparkles"
+size = "wide"
+run = ["python", "main.py"]
